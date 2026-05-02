@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakriti | Natural Skincare & Beauty</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="leaves-container"></div>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <div class="logo-icon"></div>
+            <span>प्रकृति</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fas fa-search" id="search-trigger"></i>
+            <a href="cart.html" style="position: relative; color: inherit;">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Nature's Purest Touch</h1>
+            <p>Experience the power of organic ingredients ethically sourced for your skin's health and radiance.</p>
+            <a href="shop.html" class="btn btn-primary">Shop Now</a>
+        </div>
+    </header>
+
+    <section class="categories">
+        <div class="section-title">
+            <h2>Explore Categories</h2>
+            <p>Find the perfect match for your skin type</p>
+        </div>
+        <div class="product-grid" id="category-featured">
+            <!-- Featured categories will be here -->
+        </div>
+    </section>
+
+    <section class="about-snippet" style="background-color: var(--white); text-align: center;">
+        <div class="section-title">
+            <h2>Our Philosophy</h2>
+            <p style="font-size: 1.5rem; color: var(--primary-color); margin-top: 1rem;">
+                “Beauty provided by the nature, not by the chemicals.”
+            </p>
+        </div>
+        <p style="max-width: 800px; margin: 2rem auto;">
+            At Prakriti, we believe in the wisdom of ancient Ayurveda combined with modern science. 
+            Our products are 100% natural, cruelty-free, and designed to nourish your skin and soul.
+        </p>
+        <a href="about.html" class="btn btn-primary">Read Our Story</a>
+    </section>
+
+    <section class="featured-products">
+        <div class="section-title">
+            <h2>Best Sellers</h2>
+            <p>Our community favorites</p>
+        </div>
+        <div class="product-grid" id="product-grid">
+            <!-- Injected by JS -->
+        </div>
+    </section>
+
+    <footer style="background-color: var(--primary-color); color: white; padding: 3rem 5%; text-align: center;">
+        <div class="logo" style="justify-content: center; color: white; margin-bottom: 2rem;">
+            <div class="logo-icon" style="background-color: white;"></div>
+            <span>प्रकृति</span>
+        </div>
+        <p>&copy; 2026 Prakriti Natural Skincare. All rights reserved.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

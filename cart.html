@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | Prakriti</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .cart-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+        .cart-item {
+            display: grid;
+            grid-template-columns: 80px 1fr auto;
+            align-items: center;
+            gap: 2rem;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        .cart-item img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .cart-summary {
+            margin-top: 2rem;
+            text-align: right;
+            padding-top: 2rem;
+        }
+        .cart-summary h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+        .remove-btn {
+            background: none;
+            border: none;
+            color: #ff4d4d;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div id="leaves-container"></div>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <div class="logo-icon"></div>
+            <span>प्रकृति</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="cart.html" style="position: relative; color: inherit;">
+                <i class="fas fa-shopping-cart" style="color: var(--primary-color);"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <section>
+        <div class="section-title">
+            <h1>Your Shopping Cart</h1>
+        </div>
+
+        <div class="cart-container">
+            <div id="cart-items">
+                <!-- Injected by JS -->
+            </div>
+
+            <div class="cart-summary">
+                <h3>Total: ₹<span id="cart-total">0</span></h3>
+                <button class="btn btn-primary" style="width: 100%; max-width: 300px;" onclick="checkout()">Proceed to Checkout</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+    <script>
+        function checkout() {
+            if (cart.length === 0) {
+                alert('Your cart is empty!');
+                return;
+            }
+            alert('Redirecting to secure checkout...');
+            // In a real app, this would go to a payment gateway
+        }
+    </script>
+</body>
+</html>

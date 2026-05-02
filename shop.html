@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Prakriti</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .filters {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+        }
+        .filter-btn {
+            padding: 8px 20px;
+            border: 1px solid var(--secondary-color);
+            background: transparent;
+            color: var(--primary-color);
+            border-radius: 20px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+        }
+        .search-container {
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            position: relative;
+        }
+        .search-container input {
+            width: 100%;
+            padding: 12px 20px;
+            border-radius: 30px;
+            border: 1px solid #ddd;
+            font-family: inherit;
+        }
+    </style>
+</head>
+<body>
+    <div id="leaves-container"></div>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <div class="logo-icon"></div>
+            <span>प्रकृति</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html" class="active">Shop</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="cart.html" style="position: relative; color: inherit;">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <section class="shop-header">
+        <div class="section-title">
+            <h1>Our Collection</h1>
+            <p>Naturally effective, chemically pure</p>
+        </div>
+
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Search for products (e.g. Neem, Serum)...">
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="Face Wash">Face Wash</button>
+            <button class="filter-btn" data-category="Face Serums">Face Serums</button>
+            <button class="filter-btn" data-category="Gels">Gels</button>
+            <button class="filter-btn" data-category="Moisturizers">Moisturizers</button>
+            <button class="filter-btn" data-category="Face Masks">Face Masks</button>
+            <button class="filter-btn" data-category="Face Scrubs">Face Scrubs</button>
+            <button class="filter-btn" data-category="Body Wash">Body Wash</button>
+            <button class="filter-btn" data-category="Body Scrubs">Body Scrubs</button>
+            <button class="filter-btn" data-category="Hair Oil">Hair Oil</button>
+            <button class="filter-btn" data-category="Shampoo">Shampoo</button>
+            <button class="filter-btn" data-category="Hair Mask">Hair Mask</button>
+            <button class="filter-btn" data-category="Hair Serums">Hair Serums</button>
+        </div>
+
+        <div class="product-grid" id="product-grid">
+            <!-- Injected by JS -->
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Prakriti</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .about-hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('neem_tree_bg.jpeg') no-repeat center center/cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        .quote-box {
+            background: var(--white);
+            padding: 4rem 2rem;
+            text-align: center;
+            margin: -50px 10% 0;
+            position: relative;
+            z-index: 10;
+            box-shadow: var(--shadow);
+            border-radius: 15px;
+        }
+        .quote-text {
+            font-size: 2rem;
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div id="leaves-container"></div>
+
+    <nav>
+        <a href="index.html" class="logo">
+            <div class="logo-icon"></div>
+            <span>प्रकृति</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="about.html" class="active">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <a href="cart.html" style="position: relative; color: inherit;">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </a>
+        </div>
+    </nav>
+
+    <header class="about-hero">
+        <h1>Our Story</h1>
+    </header>
+
+    <div class="quote-box">
+        <p class="quote-text">“Beauty provided by the nature, not by the chemicals.”</p>
+        <p>— The Prakriti Promise</p>
+    </div>
+
+    <section class="story-content">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <h2 style="margin-bottom: 2rem; color: var(--primary-color);">Rooted in Nature</h2>
+            <p style="margin-bottom: 1.5rem;">
+                Prakriti was born out of a desire to return to our roots. In a world full of synthetic ingredients and harsh chemicals, we wanted to create a sanctuary for your skin using only what mother nature provides.
+            </p>
+            <p style="margin-bottom: 1.5rem;">
+                Every ingredient we use—from the healing power of Neem to the radiance-boosting properties of Turmeric—is selected with care. We believe that true beauty comes from holistic well-being and a deep connection with the environment.
+            </p>
+            <h2 style="margin: 3rem 0 2rem; color: var(--primary-color);">Our Commitment</h2>
+            <ul style="list-style-type: none; padding-left: 0;">
+                <li style="margin-bottom: 1rem;"><i class="fas fa-leaf" style="color: var(--primary-color); margin-right: 10px;"></i> 100% Organic & Natural</li>
+                <li style="margin-bottom: 1rem;"><i class="fas fa-leaf" style="color: var(--primary-color); margin-right: 10px;"></i> Cruelty-Free & Vegan</li>
+                <li style="margin-bottom: 1rem;"><i class="fas fa-leaf" style="color: var(--primary-color); margin-right: 10px;"></i> Sustainable Packaging</li>
+                <li style="margin-bottom: 1rem;"><i class="fas fa-leaf" style="color: var(--primary-color); margin-right: 10px;"></i> Ethically Sourced Ingredients</li>
+            </ul>
+        </div>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
