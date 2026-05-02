@@ -129,6 +129,7 @@ let cart = JSON.parse(localStorage.getItem('prakriti_cart')) || [];
 document.addEventListener('DOMContentLoaded', () => {
     initFallingLeaves();
     updateCartCount();
+    initChatbot();
     
     if (document.getElementById('product-grid')) {
         const savedFilter = localStorage.getItem('filter');
@@ -340,4 +341,51 @@ function removeFromCart(productId) {
     saveCart();
     updateCartCount();
     renderCart();
+}
+
+// Chatbot Integration
+function initChatbot() {
+    const chatbotHTML = `
+        <div class="chatbot-widget">
+            <div class="chatbot-container" id="chatbotContainer">
+                <div class="chatbot-header">
+                    <h3>Prakriti Assistant</h3>
+                    <div class="chatbot-close" id="closeChatbot">
+                        <i class="fas fa-times"></i>
+                    </div>
+                </div>
+                <iframe
+                    src="https://www.chatbase.co/chatbot-iframe/vIfGvSOfs2GouwKCy8Hha"
+                    width="100%"
+                    height="100%"
+                    frameborder="0"
+                    allow="microphone"
+                    class="chatbot-iframe"
+                ></iframe>
+            </div>
+            <button class="chatbot-button" id="toggleChatbot">
+                <i class="fas fa-comment-dots"></i>
+            </button>
+        </div>
+    `;
+
+    document.body.insertAdjacentHTML('beforeend', chatbotHTML);
+
+    const toggleBtn = document.getElementById('toggleChatbot');
+    const closeBtn = document.getElementById('closeChatbot');
+    const container = document.getElementById('chatbotContainer');
+
+    toggleBtn.addEventListener('click', () => {
+        container.classList.toggle('active');
+        if (container.classList.contains('active')) {
+            toggleBtn.innerHTML = '<i class="fas fa-chevron-down"></i>';
+        } else {
+            toggleBtn.innerHTML = '<i class="fas fa-comment-dots"></i>';
+        }
+    });
+
+    closeBtn.addEventListener('click', () => {
+        container.classList.remove('active');
+        toggleBtn.innerHTML = '<i class="fas fa-comment-dots"></i>';
+    });
 }
